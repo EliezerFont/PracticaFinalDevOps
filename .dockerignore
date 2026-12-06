@@ -1,0 +1,9 @@
+node_modules
+.git
+.github
+tests
+app.test.js
+coverage
+.env
+npm-debug.log
+README.mddocker build -t practica-final-devops .
